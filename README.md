@@ -31,7 +31,7 @@ A local, self-hosted voice assistant and desk HUD built for Raspberry Pi hardwar
 2. **Clone this repository:**
    ```bash
    git clone https://github.com/404henryyynotfound/jarvis-voice-assistant-os.git
-   cd <your-repo-name>
+   cd jarvis-voice-assistant-os
    ```
 3. **Run the installer:**
    ```bash
