@@ -30,7 +30,7 @@ A local, self-hosted voice assistant and desk HUD built for Raspberry Pi hardwar
 1. **Flash the OS:** Install **Raspberry Pi OS Lite (64-bit)** onto your SD card using the Raspberry Pi Imager with SSH and Wi-Fi enabled.
 2. **Clone this repository:**
    ```bash
-   git clone https://github.com<your-username>/<your-repo-name>.git
+   git clone https://github.com/404henryyynotfound/jarvis-voice-assistant-os.git
    cd <your-repo-name>
    ```
 3. **Run the installer:**
